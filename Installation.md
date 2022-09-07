@@ -33,7 +33,7 @@ composer self-update --1 && composer update
 ```
 php artisan winter:up
 ```
-10. login into the backend and update configuration
+10. login into the backend and config SCART
 
 
 
