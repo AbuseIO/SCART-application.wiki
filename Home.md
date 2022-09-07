@@ -1,3 +1,5 @@
-Welcome to the SCART wiki
+Subpages
+
+[Installation](https://github.com/AbuseIO/SCART-application/wiki/Installation)
 
 
