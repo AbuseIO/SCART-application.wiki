@@ -23,7 +23,17 @@ composer require --dev winter/wn-builder-plugin
 ```
 4. Try to login into the backend; continue when working
 5. Go to root of wintercms
-6. Git clone 
+6. Git clone AbuseIO/SCART-application scart
+7. cd scart
+8. run composer
+```
+composer self-update --1 && composer update
+```
+9. update wintercms 
+```
+php artisan winter:up
+```
+10. login into the backend and update configuration
 
 
 
